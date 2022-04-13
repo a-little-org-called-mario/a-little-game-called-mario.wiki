@@ -1,0 +1,49 @@
+## Repository file structure
+
+## Self-contained components
+
+We recommend writing your code (and scenes) in the most self-contained and atomic way possible. It will end up being easier to maintain, and less prone to issues during merge (e.g. difficult and numerous merge conflicts).
+
+For example, do not hack a fireball launching logic directly in the main player script. It can be implemented it in a dedicated node that’ll get added to the player scene.
+
+```gdscript
+# Shooter.gd
+
+var flower_power: bool = false
+
+func _ready() -> void:
+    EventBus.connect("fire_flower_collected", self, "_on_flower_collected")
+
+func _input(event: InputEvent) -> void:
+    if flower_power && event.is_action_pressed("shoot"):
+        shoot()
+
+func shoot() -> void:
+    pass # The actual shooting code
+
+func _on_flower_collected() -> void:
+    flower_power = true
+```
+
+Here, we don’t even need anything from the main player script. So there’s really no reason for our logic to be implemented over there.
+
+Remember that when you are working within a `PackedScene`, you hold a reference of the root node of that scene through the `owner` property. We could for instance want to call a visual feedback on the player whenever we shoot a fireball.
+
+```gdscript
+# Shooter.gd
+
+onready var player: Player = owner
+
+func shoot() -> void:
+    # The actual shooting code
+    player.bounce()
+```
+
+## Do not reference upward
+
+It is generally not considered a good practice to reference nodes upward in the scene tree. The usual moto is *call down, signal up*. Meaning that it is fine for a node to have direct access onto its children (and further down) but should rely on looser means of communication with its parent (and further up). Solutions for this include [signals](https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html), or even [groups](https://docs.godotengine.org/en/stable/tutorials/scripting/groups.html).  
+
+For further reading, I recommend [this article](https://kidscancode.org/godot_recipes/basics/node_communication/) by KidsCanCode.
+
+## Collision layers and masks
+
