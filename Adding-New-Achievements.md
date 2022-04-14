@@ -1,6 +1,8 @@
 # Using Existing Achievement Types
 
-If you just want to add an achievement of a type that is already there, for example "collect a number of coins", create a new resource in the achievements/global or achievements/level/LEVEL_NUMBER folder.
+If you just want to add an achievement of a type that is already there, for example "collect a number of coins", create a new resource in the `res://achievements/global` or `res://achievements/level/LEVEL_NUMBER` folder.
+
+Make sure to add the description to the localization file.
 
 # Adding A New Achievement Type
 
