@@ -6,22 +6,22 @@ as much as we would love to just open a Google Drive folder and let anyone drop 
 
 **so...here is a short, non-technical guide that walks you through submitting an asset "donation" to the project.**
 
-# Step 1: [Sign up for a GitHub account](https://github.com/signup)
+# [Sign up for a GitHub account](https://github.com/signup)
 
-# Step 2: [Fork the project](https://github.com/a-little-org-called-mario/a-little-game-called-mario/fork)
+# [Fork the project](https://github.com/a-little-org-called-mario/a-little-game-called-mario/fork)
 you can leave the name and description as their defaults - just hit the green `Create Fork` button and you're good!
 
 ![image](https://user-images.githubusercontent.com/36773942/163294518-ab8fb3db-d947-4a1e-8707-91a12c7ed20a.png)
 
-# Step 3: Open the `.asset_donations` folder on your new fork
+# Open the `.asset_donations` folder on your new fork
 it should be at the very top of the file list
 
 ![Screen Shot 2022-04-13 at 8 12 34 PM](https://user-images.githubusercontent.com/36773942/163294738-92fbba0c-a7c7-43eb-8410-6f158fbcec35.png)
 
-# Step 4: Open the `Add file` menu and click `Upload files`
+# Open the `Add file` menu and click `Upload files`
 ![Screen Shot 2022-04-13 at 8 19 32 PM](https://user-images.githubusercontent.com/36773942/163295283-ff0b36e6-92d4-437e-96b2-560a2c37c70b.png)
 
-# Step 5: Upload your assets
+# Upload your assets
 
 **the most important part here is to tick the second option before hitting the green button!**
 
@@ -29,7 +29,7 @@ title and description are optional, but feel free to comment with your thoughts 
 
 ![Screen Shot 2022-04-13 at 8 28 03 PM](https://user-images.githubusercontent.com/36773942/163296270-ac4376b2-8604-4916-9c86-8c094667db60.png)
 
-# Step 6: Submit!
+# Submit!
 
 almost done! just a few sub-steps here:
 
