@@ -6,9 +6,7 @@ Make sure to add the description to the localization file.
 
 # Adding A New Achievement Type
 
-## Extending The Achievement Class
-
-To create a new type of achievement, add a new script that extends the Achievements class:
+To create a new type of achievement, add a new script that extends the `Achievement` class:
 
 ```gdscript
 extends Achievement
