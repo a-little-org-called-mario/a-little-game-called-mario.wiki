@@ -17,6 +17,6 @@ The translations are stored inside a csv file under `res://localization/loca.csv
 English text,German Text
 ```
 
-## Changes To The English Text
+## Changing The Source Text
 
 If you find a typo or want to change some translatable text in the game, make sure to change it in the csv file as well!
