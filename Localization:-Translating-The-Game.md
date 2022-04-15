@@ -1,0 +1,18 @@
+## Adding Translatable Text
+
+If you want text inside the game to be translatable, you can use the `tr` function like this:
+
+```gdscript
+var translated = tr("Untranslated text")
+```
+
+Many Control nodes like Labels, Buttons etc already translate their text automatically. One exception is RichTextLabel; for that you can use the `TranslatableRichTextLabel`. The `bbcode` is the text that will be translated.
+
+## Adding Translations
+
+The translations are stored inside a csv file under `res://localization/loca.csv`. It is structured like this:
+
+``csv
+"keys","<LANG>"
+English text,German Text
+```
