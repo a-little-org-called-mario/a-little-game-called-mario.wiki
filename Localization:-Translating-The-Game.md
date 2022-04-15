@@ -12,7 +12,7 @@ Many Control nodes like Labels, Buttons etc already translate their text automat
 
 The translations are stored inside a csv file under `res://localization/loca.csv`. It is structured like this:
 
-``csv
+```csv
 "keys","<LANG>"
 English text,German Text
 ```
