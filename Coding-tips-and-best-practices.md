@@ -49,6 +49,16 @@ For reference, here is the kind of structure we are ultimately shooting for.
 └── shaders
 ```
 
+## Use decent naming
+
+Whether it is nodes in your scenes or variables in your code, try and name things decently.  
+
+For example, avoid naming your variable `data` or `object` or single letter words¹. Prefer descriptive names conveying information about that variable's content and purpose.  
+
+On the same level, avoid creating scenes that contain a bunch of similar nodes with incremental names (e.g. a UI scene containing `RichTextLabel`, `RichTextLabel2`, `RichTextLabel3` and so on). Again, try to convey information about the nodes through their names.
+
+¹ Obviously, this doesn't apply for commonly accepted things such as `i` for iterators or `x`, `y`, `z` for coordinate systems, etc. 
+
 ## Self-contained components
 
 We recommend writing your code (and scenes) in the most self-contained and atomic way possible. It will end up being easier to maintain, and less prone to issues during merge (e.g. difficult and numerous merge conflicts).
