@@ -6,7 +6,7 @@ There is a lot of good content out there to learn how Godot works and how to wor
 * The official [Godot documentation](https://docs.godotengine.org/en/stable/)
 * KidsCanCode's [Godot recipes](http://kidscancode.org/godot_recipes/)
 * GDQuest's [Godot tutorials](https://www.gdquest.com/tutorial/godot/)
-* Heartbeat's [YouTube channel](https://www.youtube.com/c/uheartbeast/featured)
+* HeartBeast's [YouTube channel](https://www.youtube.com/c/uheartbeast/featured)
 
 ## Repository file structure
 
