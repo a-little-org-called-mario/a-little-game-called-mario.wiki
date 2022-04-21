@@ -63,9 +63,9 @@ var dialog_ui = $CanvasLayer/UI/DialogUI
 dialog_ui.start(preload("shop.json"), character)
 ```
 
-### Advanced Dialogs
+## Advanced Dialogs
 
-#### Hubs
+### Hubs
 
 Hubs are a common pattern inside dialog-based games. They provide a dialog message you can return to after completing branches inside a dialog. This can be achieved using the `goto` property.
 
@@ -110,7 +110,7 @@ Hubs are a common pattern inside dialog-based games. They provide a dialog messa
 }
 ```
 
-#### Events
+### Events
 
 To get the dialogs to interact with GDScript you can use events. When an event is hit the dialog UI will emit an `event_occured` signal.
 
@@ -132,7 +132,7 @@ To get the dialogs to interact with GDScript you can use events. When an event i
 }
 ```
 
-#### Giving Items
+### Giving Items
 
 You can give the players items after a dialog has finished.
 
@@ -156,7 +156,7 @@ The name should be the file name of the item data resource without extension.
 }
 ```
 
-#### Conditions
+### Conditions
 
 Conditions can be used inside dialogs or conditions to create branching dialogs.
 
@@ -210,11 +210,11 @@ Conditions can be used inside dialogs or conditions to create branching dialogs.
 }
 ```
 
-##### Custom Condition Methods
+#### Custom Condition Methods
 
 When you set the field `custom`, the method with the same name will be executed on the main story mode script. The condition is only true if the method returned true.
 
-##### Only Showing The Player Something Once
+#### Only Showing The Player Something Once
 
 If it doesn't make sense that the player reaches the same dialog twice you can use the `occurence` number:
 
