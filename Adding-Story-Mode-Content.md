@@ -246,7 +246,7 @@ If it doesn't make sense that the player reaches the same dialog twice you can u
 	"choices": [
 		"Maybe...",
 		{
-			"text": "Yes, we have.",
+			"text": "No, this is the first time!.",
 			"condition": {
 				"occurence": 1
 			}
