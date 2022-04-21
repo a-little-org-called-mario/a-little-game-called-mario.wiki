@@ -156,6 +156,27 @@ The name should be the file name of the item data resource without extension.
 }
 ```
 
+### Letting Multiple Characters Speak
+
+Often times it is necessary to have multiple dialogs speak in one conversation. You can do so by chaining dialogs together and setting the `character` property:
+
+```json
+{
+	"$schema": "schema/dialog.schema.json",
+	"text": "I am the original speaker!",
+	"next": [
+		{
+			"text": ["I AM THE SECOND SPEAKER!"],
+			"character": "wizard_dude"
+		},
+		{
+			"text": "i am the third speaker",
+			"character": "donk"
+		}
+	]
+}
+```
+
 ### Conditions
 
 Conditions can be used inside dialogs or conditions to create branching dialogs.
