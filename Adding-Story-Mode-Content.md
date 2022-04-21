@@ -57,9 +57,9 @@ Choices can be a list of responses the player can choose.
 To make the dialog appear in the game you need to assign it to a character or start it inside a script like this:
 
 ```gdscript
- Get a reference to the dialog UI.
+# Get a reference to the dialog UI.
 var dialog_ui = $CanvasLayer/UI/DialogUI
- Start the "shop" dialog. `character` is optional.
+# Start the "shop" dialog. `character` is optional.
 dialog_ui.start(preload("shop.json"), character)
 ```
 
