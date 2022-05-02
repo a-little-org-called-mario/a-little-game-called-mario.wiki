@@ -63,6 +63,10 @@ var dialog_ui = $CanvasLayer/UI/DialogUI
 dialog_ui.start(preload("shop.json"), character)
 ```
 
+## Cutscenes
+
+If you want an animation to play during a dialog, add it to the `CutScenePlayer` animation player. To trigger the cutscene, add an `event` property with the same name as the animation. The dialog will resume after the animation is done playing.
+
 ## Advanced Dialogs
 
 ### Hubs
