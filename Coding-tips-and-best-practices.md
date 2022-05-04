@@ -118,4 +118,6 @@ func shoot() -> void:
 
 When working with objects that need to collide with each other (physics bodies or areas), it is important to actually configure their collision layers and masks.  
 
-If you haven't already, we invite you to read the [official documentation](https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#collision-layers-and-masks) on the matter. But long story short, we usually don't want *everything* to report collisions with *everything else*. That's exactly what layers and masks are for. One represents what your object is, the other what it should be colliding with. Take a minute to think about it and configure your object accordingly (the right answer won't be 1 and 1).
+If you haven't already, we invite you to read the [official documentation](https://docs.godotengine.org/en/stable/tutorials/physics/physics_introduction.html#collision-layers-and-masks) on the matter. But long story short, we usually don't want *everything* to report collisions with *everything else*. That's exactly what layers and masks are for. One represents what your object is, the other what it should be colliding with. Take a minute to think about it and configure your object accordingly (the right answer won't be 1 and 1).  
+
+We are currently trying to move everything away from layer 1, so we can easily check for misconfiguration. Please try to ease that process by not using this layer any more.
